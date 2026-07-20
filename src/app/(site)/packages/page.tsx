@@ -22,6 +22,11 @@ function packageFeatureLines(pkg: PackageRow): string[] {
 export default async function PackagesPage() {
   const [packages, cta] = await Promise.all([getPackages(), getCtaSiteConfig()]);
   const bookBase = cta.bookNowPath || "/book-now";
+  const orderedPackages = [...packages].sort((a, b) => {
+    if (a.slug === "recurring-cleaning") return -1;
+    if (b.slug === "recurring-cleaning") return 1;
+    return a.sort_order - b.sort_order;
+  });
 
   return (
     <div className="bg-slate-50">
@@ -36,7 +41,7 @@ export default async function PackagesPage() {
       </div>
 
       <div className="mx-auto max-w-6xl space-y-8 px-4 py-12 sm:px-6 lg:space-y-10 lg:px-8 lg:py-16">
-        {packages.map((pkg) => {
+        {orderedPackages.map((pkg) => {
           const lines = packageFeatureLines(pkg);
           const bookHref = `${bookBase}?package=${encodeURIComponent(pkg.slug)}`;
           return (

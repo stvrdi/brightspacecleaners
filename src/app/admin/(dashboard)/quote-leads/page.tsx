@@ -34,7 +34,7 @@ export default async function AdminQuoteLeadsPage() {
       <div>
         <h1 className="text-2xl font-semibold text-slate-900">Quote leads</h1>
         <p className="mt-2 text-sm text-slate-600">
-          Requests from the Get a quote form. Follow up here; booking happens through the online booking form.
+          Legacy leads from the old site quote form. New quote requests go to Jobber—check your Jobber inbox for current requests.
         </p>
       </div>
 

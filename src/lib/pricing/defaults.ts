@@ -104,6 +104,21 @@ export const DEFAULT_BOOKING_PAYMENT_SETTINGS: BookingPaymentSettings = {
 
 export const FALLBACK_PACKAGES: PackageRow[] = [
   {
+    id: "local-recurring",
+    slug: "recurring-cleaning",
+    name: "Recurring Cleaning",
+    short_description:
+      "Scheduled visits with frequency discounts to keep your home consistently clean.",
+    description: null,
+    base_price_cents: 11900,
+    estimated_hours: 2.5,
+    inclusions: [],
+    ideal_use_case:
+      "Households that want set-it-and-forget-it cleanliness.",
+    is_active: true,
+    sort_order: 1,
+  },
+  {
     id: "local-basic",
     slug: "basic-clean",
     name: "Basic Clean",
@@ -116,7 +131,7 @@ export const FALLBACK_PACKAGES: PackageRow[] = [
     ideal_use_case:
       "Busy families and professionals who want dependable maintenance cleaning.",
     is_active: true,
-    sort_order: 1,
+    sort_order: 2,
   },
   {
     id: "local-deep",
@@ -131,7 +146,7 @@ export const FALLBACK_PACKAGES: PackageRow[] = [
     ideal_use_case:
       "Seasonal refreshes, post-winter buildup, or first-time service.",
     is_active: true,
-    sort_order: 2,
+    sort_order: 3,
   },
   {
     id: "local-move",
@@ -145,21 +160,6 @@ export const FALLBACK_PACKAGES: PackageRow[] = [
     inclusions: [],
     ideal_use_case:
       "Lease turnovers, new home move-ins, and listing prep.",
-    is_active: true,
-    sort_order: 3,
-  },
-  {
-    id: "local-recurring",
-    slug: "recurring-cleaning",
-    name: "Recurring Cleaning",
-    short_description:
-      "Scheduled visits with frequency discounts to keep your home consistently clean.",
-    description: null,
-    base_price_cents: 11900,
-    estimated_hours: 2.5,
-    inclusions: [],
-    ideal_use_case:
-      "Households that want set-it-and-forget-it cleanliness.",
     is_active: true,
     sort_order: 4,
   },

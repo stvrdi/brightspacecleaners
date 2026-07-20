@@ -193,8 +193,8 @@ export function PackagePreview({
             Not sure which package fits?
           </h3>
           <p className="mx-auto mt-2 max-w-md text-sm leading-relaxed text-[var(--bsc-slate)] sm:text-[15px]">
-            Get a personalized quote in minutes—tell us a bit about your home and we will
-            point you in the right direction.
+            Get a personalized quote in minutes—submit a request and we will follow up
+            with options for your home.
           </p>
           <div className="mx-auto mt-6 flex w-full max-w-md flex-col gap-3 sm:max-w-none sm:flex-row sm:justify-center sm:gap-3.5 sm:px-4">
             <TrackedButtonLink

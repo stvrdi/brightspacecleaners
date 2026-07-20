@@ -114,16 +114,15 @@ export function Hero({
                 </Fragment>
               ))}
             </div>
+          </div>
 
+          <div className="flex w-full max-w-[400px] flex-col items-center gap-3 justify-self-center min-[480px]:max-w-[420px] lg:max-w-[min(100%,430px)] lg:items-stretch lg:justify-self-end lg:self-start lg:-translate-y-5">
             <Link
               href="/packages"
-              className="hidden min-h-11 items-center text-[13px] font-bold leading-snug text-[var(--bsc-navy-soft)] underline decoration-[var(--bsc-gold-line)] decoration-[1.5px] underline-offset-[5px] transition-colors hover:text-[var(--bsc-navy-ink)] lg:inline-flex"
+              className="inline-flex min-h-11 items-center justify-center text-center text-[15px] font-bold leading-snug text-[var(--bsc-navy-soft)] underline decoration-[var(--bsc-gold-line)] decoration-[1.5px] underline-offset-[6px] transition-colors hover:text-[var(--bsc-navy-ink)] sm:text-[16px]"
             >
               View packages &amp; starting prices
             </Link>
-          </div>
-
-          <div className="w-full max-w-[400px] justify-self-center min-[480px]:max-w-[420px] lg:max-w-[min(100%,430px)] lg:justify-self-end lg:self-start lg:row-span-1 lg:-translate-y-5">
             <HeroBookingPanel
               minPriceCents={minPriceCents}
               quoteHref={quoteHref}
@@ -131,7 +130,7 @@ export function Hero({
             />
           </div>
 
-          <div className="space-y-4 lg:col-span-2 lg:hidden">
+          <div className="lg:col-span-2 lg:hidden">
             <div className="flex flex-wrap items-center gap-2 rounded-lg border border-[var(--bsc-border)]/90 bg-white/75 px-2.5 py-2 shadow-[0_1px_3px_rgba(5,13,24,0.04),var(--shadow-sm)] backdrop-blur-md">
               {trustUnderCtas.map(({ label, Icon }) => (
                 <span
@@ -145,12 +144,6 @@ export function Hero({
                 </span>
               ))}
             </div>
-            <Link
-              href="/packages"
-              className="inline-flex min-h-11 items-center text-[13px] font-bold text-[var(--bsc-navy-soft)] underline decoration-[var(--bsc-gold-line)] decoration-[1.5px] underline-offset-[5px] transition-colors hover:text-[var(--bsc-navy-ink)]"
-            >
-              View packages &amp; starting prices
-            </Link>
           </div>
         </div>
       </div>

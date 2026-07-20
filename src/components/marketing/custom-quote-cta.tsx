@@ -77,7 +77,7 @@ export function CustomQuoteCta({ quoteHref, bookHref }: Props) {
           <SectionHeading
             eyebrow="Custom quote"
             title="Get your custom cleaning quote in minutes"
-            description="Share a few details and we\u2019ll send a tailored quote. Ready now? Book instantly with live availability."
+            description="Request a quote through our Jobber form\u2014no obligation. Ready to schedule? Book online in minutes."
             className="max-w-2xl"
             titleClassName="text-[1.5rem] leading-[1.2] sm:text-[1.85rem] md:text-[2.125rem] md:leading-[1.18] lg:text-[2.25rem]"
           />
